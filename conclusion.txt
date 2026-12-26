@@ -1,0 +1,13 @@
+# Project Conclusion
+
+The aerodynamic reconstruction and performance evaluation of the lightweight, unpowered RC glider was completed using XFLR5 and Python.
+
+AG35 was provisionally selected after comparing E387, AG35 and SD7037 at low Reynolds numbers. Subsequent finite-wing analysis showed that AG35 achieved a higher maximum lift-to-drag ratio than SD7037 across the evaluated flight speeds, with an improvement of approximately 4.2–5.4%.
+
+A simplified Python aerodynamic model estimated a maximum L/D of 14.616, a best-glide speed of 4.268 m/s and a minimum sink rate of 0.2553 m/s. Under idealised steady-glide assumptions and an estimated release height of 2.3 m, the theoretical glide range was 33.62 m and endurance was 9.01 seconds.
+
+The project demonstrates the application of low-Reynolds-number airfoil analysis, finite-wing aerodynamic modelling and analytical flight-performance calculations to a reconstructed RC glider.
+
+The results are numerical predictions rather than experimental validation. Uncertainties in the reconstructed geometry, aerodynamic assumptions, transition modelling and actual flight conditions should be considered when interpreting the results.
+
+Overall, AG35 was identified as a promising airfoil for the reconstructed glider, and the project established a useful baseline for its aerodynamic and glide-performance characteristics.
