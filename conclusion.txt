@@ -4,6 +4,6 @@ AG35 was selected after comparing it with E387 and SD7037 at low Reynolds number
 
 The constant-drag model predicted a maximum L/D of 14.6 and a glide range of 33.6 m from the measured 2.3 m release height. Across 32 flights, the glider averaged 27.9 m.
 
-A separate polar-based optimisation of span and chord predicted a 6.46% higher L/D (16.17 to 17.21) with a 1.20 m span and 0.18 m chord. Both values are at their upper limits, so this is the best design only within the chosen bounds.
+A separate polar-based optimisation of span and chord predicted a 4.56% higher L/D (12.05 to 12.60) with a 1.20 m span and 0.18 m chord. Both values are at their upper limits, so this is the best design only within the chosen bounds.
 
 These are numerical predictions. The optimised wing has not been built, structurally checked or flight-tested.

@@ -55,15 +55,15 @@ where S = bc, AR = b²/S, e = 0.85 and f = 0.0010 m² (assumed fuselage and tail
 | Wing area | 0.180 m² | 0.216 m² |
 | Aspect ratio | 8.00 | 6.67 |
 | Total mass | 150.0 g | 167.6 g |
-| Speed | 5.90 m/s | 5.83 m/s |
-| Reynolds number | 58,956 | 70,000 |
-| Best-glide CL | 0.384 | 0.365 |
-| L/D | 16.17 | 17.21 |
+| Speed | 5.00 m/s | 5.00 m/s |
+| Reynolds number | 49,994 | 60,000 |
+| Best-glide CL | 0.534 | 0.497 |
+| L/D | 12.05 | 12.60 |
 
-**Predicted L/D gain: 6.46%** over the same-model baseline. The span and chord upper limits are both active, so this is the best design within the bounds, not evidence of an optimum beyond them.
+**Predicted L/D gain: 4.56%** over the same-model baseline. The span and chord upper limits are both active, so this is the best design within the bounds, not evidence of an optimum beyond them.
 
-- **Chord limit 0.20 m (sensitivity only):** L/D 17.72. The Reynolds limit of 80,000 is also active.
-- **Parasite drag area ±50% (chord ≤ 0.18 m):** L/D 19.40 to 15.60. The preferred geometry is unchanged.
+- **Chord limit 0.20 m (sensitivity only):** L/D 12.86.
+- **Parasite drag area ±50% (chord ≤ 0.18 m):** L/D 13.41 to 11.90. The preferred geometry is unchanged.
 
 ![AG35 wing optimisation contour](results/optimisation/ag35_optimisation_contour.png)
 
@@ -74,9 +74,10 @@ where S = bc, AR = b²/S, e = 0.85 and f = 0.0010 m² (assumed fuselage and tail
 | Model (baseline geometry) | L/D | Idealised range |
 |---|---:|---:|
 | Constant drag | 14.62 | 33.6 m |
-| Polar-based | 16.17 | 37.2 m |
+| Polar-based | 12.05 | 27.7 m |
 
-Both models predict more range than was flown. The two L/D values come from different models and are not a design improvement.
+The constant-drag model overpredicts range. The polar-based estimate is close to the flight mean, but it ignores launch speed, so this is not a validation. The two L/D values come from different models and are not a design improvement.
+
 
 ## 6. Limitations
 
