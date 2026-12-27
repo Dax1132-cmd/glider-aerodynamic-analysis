@@ -1,13 +1,9 @@
-# Project Conclusion
+# Conclusion
 
-The aerodynamic reconstruction and performance evaluation of the lightweight, unpowered RC glider was completed using XFLR5 and Python.
+AG35 was selected after comparing it with E387 and SD7037 at low Reynolds numbers. In finite-wing analysis, it gave 4.2–5.4% higher maximum L/D than SD7037.
 
-AG35 was provisionally selected after comparing E387, AG35 and SD7037 at low Reynolds numbers. Subsequent finite-wing analysis showed that AG35 achieved a higher maximum lift-to-drag ratio than SD7037 across the evaluated flight speeds, with an improvement of approximately 4.2–5.4%.
+The constant-drag model predicted a maximum L/D of 14.6 and a glide range of 33.6 m from the measured 2.3 m release height. Across 32 flights, the glider averaged 27.9 m.
 
-A simplified Python aerodynamic model estimated a maximum L/D of 14.616, a best-glide speed of 4.268 m/s and a minimum sink rate of 0.2553 m/s. Under idealised steady-glide assumptions and an estimated release height of 2.3 m, the theoretical glide range was 33.62 m and endurance was 9.01 seconds.
+A separate polar-based optimisation of span and chord predicted a 6.46% higher L/D (16.17 to 17.21) with a 1.20 m span and 0.18 m chord. Both values are at their upper limits, so this is the best design only within the chosen bounds.
 
-The project demonstrates the application of low-Reynolds-number airfoil analysis, finite-wing aerodynamic modelling and analytical flight-performance calculations to a reconstructed RC glider.
-
-The results are numerical predictions rather than experimental validation. Uncertainties in the reconstructed geometry, aerodynamic assumptions, transition modelling and actual flight conditions should be considered when interpreting the results.
-
-Overall, AG35 was identified as a promising airfoil for the reconstructed glider, and the project established a useful baseline for its aerodynamic and glide-performance characteristics.
+These are numerical predictions. The optimised wing has not been built, structurally checked or flight-tested.
