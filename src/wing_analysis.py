@@ -11,12 +11,6 @@ class WingAnalysis:
     Processes and compares AG35 and SD7037 finite-wing
     aerodynamic data exported from XFLR5.
 
-    The analysis compares:
-    - Maximum sampled lift-to-drag ratio
-    - Lift and drag characteristics
-    - Drag components
-    - Drag at identical lift coefficients
-
     Results are numerical predictions from XFLR5,
     not experimental flight measurements.
     """
@@ -82,12 +76,13 @@ class WingAnalysis:
 
         data = data.apply(pd.to_numeric, errors="coerce")
 
-        if data.empty:
-            raise ValueError(f"Empty dataset: {file_path}")
+        # Remove invalid numerical rows.
+        data = data.replace([np.inf, -np.inf], np.nan)
+        data = data.dropna()
 
-        if not np.isfinite(data.to_numpy()).all():
+        if data.empty:
             raise ValueError(
-                f"Non-finite values found in {file_path}"
+                f"No valid numerical data in {file_path}"
             )
 
         if (data["CD"] <= 0).any():
@@ -95,12 +90,17 @@ class WingAnalysis:
                 f"Non-positive drag coefficient in {file_path}"
             )
 
-        if (data["CL"] <= 0).any():
+        # Keep only positive lift-coefficient operating points.
+        data = data[data["CL"] > 0].copy()
+
+        if data.empty:
             raise ValueError(
-                f"Non-positive lift coefficient in {file_path}"
+                f"No positive CL data available in {file_path}"
             )
 
         data["L_D"] = data["CL"] / data["CD"]
+
+        data = data.sort_values("CL").reset_index(drop=True)
 
         return data
 
@@ -120,7 +120,7 @@ class WingAnalysis:
 
             print(
                 f"Loaded {name}: "
-                f"{len(self.datasets[name])} data points"
+                f"{len(self.datasets[name])} positive CL points"
             )
 
         print(
@@ -439,7 +439,7 @@ class WingAnalysis:
                 label="SD7037"
             )
 
-            plt.xlabel("Lift Coefficient (CL)")
+            plt.xlabel("CL")
             plt.ylabel("Total Drag Coefficient (CD)")
 
             plt.title(

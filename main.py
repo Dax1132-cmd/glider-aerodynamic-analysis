@@ -31,12 +31,16 @@ from src.wing_analysis import WingAnalysis
 # PROJECT CONFIGURATION
 # --------------------------------------------------
 
-RELEASE_HEIGHT = 2.30  # Estimated hand-launch release height (m)
+RELEASE_HEIGHT = 2.30  # Measured hand-launch release height (m)
 
 ANALYSIS_CL = 0.80
 
 CL_MIN = 0.20
-CL_MAX = 1.40
+
+# Provisional operating limit based on available XFLR5 data.
+# This is not a confirmed experimental stall limit.
+CL_MAX = 0.91
+
 CL_POINTS = 1000
 
 
@@ -117,7 +121,7 @@ def run_performance_analysis(geometry, aerodynamics):
     print("-" * 45)
 
     print(
-        f"Estimated release height : "
+        f"Measured release height : "
         f"{range_results['release_height_m']:.2f} m"
     )
 
@@ -162,7 +166,6 @@ def run_wing_analysis():
     if missing_files:
 
         print("\nXFLR5 analysis skipped.")
-
         print("The following data files are missing:")
 
         for file_path in missing_files:
@@ -247,12 +250,17 @@ def display_final_summary(
     print("\nTHEORETICAL FLIGHT ESTIMATES")
 
     print(
-        f"Glide range           : "
+        f"Measured release height : "
+        f"{range_results['release_height_m']:.2f} m"
+    )
+
+    print(
+        f"Glide range             : "
         f"{range_results['theoretical_glide_range_m']:.2f} m"
     )
 
     print(
-        f"Endurance             : "
+        f"Endurance               : "
         f"{range_results['theoretical_endurance_s']:.2f} s"
     )
 
