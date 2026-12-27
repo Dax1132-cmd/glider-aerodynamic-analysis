@@ -359,7 +359,7 @@ def interpolate_profile_drag(cl, reynolds, polars):
         dataframe = polars[re_value]
 
         cl_data = dataframe["CL"].to_numpy()
-        cdp_data = dataframe["CDp"].to_numpy()
+        cdp_data = dataframe["CD"].to_numpy()
 
         if cl < cl_data.min() or cl > cl_data.max():
             return None
